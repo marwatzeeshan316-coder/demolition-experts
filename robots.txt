@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thedemolitionexperts.com/sitemap.xml
+Sitemap: https://marwatzeeshan316-coder.github.io/demolition-experts/sitemap.xml
